@@ -1,5 +1,5 @@
 ## 更新时间 2027-1-1
-# 2026年最新免费节点clash/v2ray免费节点clashnode订阅链接地址  
+# 2027年最新免费节点clash/v2ray免费节点clashnode订阅链接地址  
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://tg-nav.github.io/clashnode" target="_blank">点击跳转</a>
 
 ### 关注<span style="color: #ff0000;"><a style="color: #ff0000;" href="https://t.me/clashjd">「TG频道</a>」</span>可第一时间获得节点更新消息，还可解锁神秘高速节点！
@@ -57,15 +57,15 @@
 
 ### Clash订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270101.yaml
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270101.yaml
 
 ### V2ray订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270101.txt
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270101.txt
 
 ### sing-box订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270101.json
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270101.json
 
 
 ## 更多clash节点订阅 ：
